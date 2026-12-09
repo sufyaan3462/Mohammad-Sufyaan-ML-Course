@@ -20,9 +20,10 @@ This section contains the labs and exercises completed during the course.
 - Lab 5 – L05 Bio-Inspired Perception Pipeline
 - Lab 7 – L07 A Practice Audit for Your Midterm Project
 
-## Course Assignments and Projects
+## Course Assignments 
 
-This section contains my assignments
+This section contains my assignments.
+
 - A01 A Conversation Between Brain and AI
 - A03 Bridging Neuroscience and Artificial Intelligence
 - A04: Exploring Spiking Neurons with Wolfram
