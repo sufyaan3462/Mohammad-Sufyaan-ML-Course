@@ -15,7 +15,3 @@ I learned the importance of testing AI systems instead of assuming they always p
 ## Challenges
 
 One challenge was deciding how to evaluate different aspects of an AI system and interpret the results. This exercise helped me better understand the importance of careful testing and documentation.
-
-## Files
-
-- Lab 7 audit exercises and supporting files.
