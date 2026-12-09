@@ -18,5 +18,3 @@ One challenge was understanding how individual processing units contribute to a 
 
 ## Files
 
-- Lab 2 code and simulation files.
-  
