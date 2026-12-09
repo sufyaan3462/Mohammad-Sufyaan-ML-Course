@@ -16,5 +16,3 @@ I learned how groups of neurons and cortical columns can work together to proces
 
 One challenge was understanding how individual processing units contribute to a larger decision. Working through the simulation helped me better understand the relationship between neuroscience and artificial intelligence.
 
-## Files
-
