@@ -22,7 +22,14 @@ This section contains the labs and exercises completed during the course.
 
 ## Course Assignments and Projects
 
-This section contains my major assignments and projects.
+This section contains my assignments
+- A01 A Conversation Between Brain and AI
+- A03 Bridging Neuroscience and Artificial Intelligence
+- A04: Exploring Spiking Neurons with Wolfram
+
+## Course Projects
+
+This section contains my projects.
 
 - Midterm Project – AI System Evaluation and Experiments
 - Final Project – Comprehensive AI Audit Report
