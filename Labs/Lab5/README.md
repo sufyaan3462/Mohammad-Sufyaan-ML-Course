@@ -15,7 +15,3 @@ I learned how biological systems process sensory information and how these ideas
 ## Challenges
 
 One challenge was understanding how the different stages of a perception pipeline work together. Working through the lab helped me better understand how biological processes can inspire AI designs.
-
-## Files
-
-- Lab 5 code and perception pipeline files.
