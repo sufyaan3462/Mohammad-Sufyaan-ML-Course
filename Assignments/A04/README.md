@@ -19,6 +19,3 @@ I learned how spiking neuron models represent biological electrical activity. I 
 ## Challenges
 
 One challenge was understanding how the mathematical model represents the behavior of a biological neuron. Working through the simulation helped me connect neuroscience concepts with computational methods.
-
-## Files
-
