@@ -19,10 +19,3 @@ The experiments helped me better understand how AI systems respond to different 
 ## Challenges
 
 One challenge was designing experiments that could reveal different aspects of the AI system. Comparing results and identifying patterns also required careful observation and documentation.
-
-## Files
-
-- Midterm project report.
-- Experiment results.
-- Supporting screenshots and documentation.
-- Additional project materials.
