@@ -1,21 +1,21 @@
-# Midterm Project – AI System Evaluation and Experiments
+# Midterm Project – Bio-Inspired AI Audit
 
 ## Overview
+This project tested ChatGPT to see how its abilities compare with concepts from the human brain. I focused on how it follows instructions, remembers information, and responds to emotional words.
 
-This project focuses on evaluating an artificial intelligence system through hands-on experiments. The goal was to examine how the system performs, identify its strengths and limitations, and consider important concerns related to AI reliability and responsible use.
+## What I Did
+- Tested ChatGPT's ability to complete five different tasks in one prompt.
+- Tested its memory by giving it six facts about a made-up town called Bellmere and asking it to recall them later.
+- Tested how ChatGPT responds to neutral, frustrated, and sad messages about studying for an exam.
+- Compared the results with brain concepts such as architecture, memory, learning, emotion, and motivation.
 
-## Problem
+## Results
+- ChatGPT completed all five tasks correctly in Experiment 1.
+- ChatGPT correctly remembered all six facts in Experiment 2.
+- ChatGPT changed its tone and advice based on the emotional words in Experiment 3.
 
-The purpose of this project was to evaluate an AI system and understand how well it performs under different conditions. The evaluation focused on identifying possible weaknesses, limitations, and areas for improvement.
+## What I Learned
+I learned that ChatGPT can follow instructions, recall information from a conversation, and respond to emotional language. However, it does not process information or experience emotions the same way humans do. AI uses computer processes, while the human brain uses biological neurons and brain activity.
 
-## Approach and Methods
-
-I tested the AI system using multiple experiments. I examined its responses, analyzed its behavior, and documented the results. I also considered areas such as accuracy, consistency, bias, transparency, and reliability.
-
-## Results and What I Learned
-
-The experiments helped me better understand how AI systems respond to different inputs and why systematic testing is important. I learned that AI systems can have limitations and that their performance should be evaluated carefully rather than assumed to be reliable.
-
-## Challenges
-
-One challenge was designing experiments that could reveal different aspects of the AI system. Comparing results and identifying patterns also required careful observation and documentation.
+## Next Steps
+For the final project, I planned to test more course modules and create a Brain vs. AI Scorecard to compare ChatGPT with human brain processes.
