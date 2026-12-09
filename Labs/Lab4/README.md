@@ -16,6 +16,3 @@ I learned how neurons use electrical signals to communicate and how models such 
 
 One challenge was understanding how changes in input current affect neuron activity and spike frequency. Working with the simulation helped me understand how biological neuron behavior can be represented mathematically.
 
-## Files
-
-- Lab 4 code and neuron simulation files.
