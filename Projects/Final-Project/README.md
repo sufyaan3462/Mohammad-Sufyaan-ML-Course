@@ -19,10 +19,3 @@ This project helped me understand the importance of evaluating AI systems beyond
 ## Challenges
 
 One challenge was organizing the experiment results and connecting the findings to the overall evaluation. Completing this project helped strengthen my ability to analyze AI systems and communicate findings clearly.
-
-## Files
-
-- Complete AI audit report.
-- Experiment results and analysis.
-- Supporting screenshots and evidence.
-- Additional project documentation.
