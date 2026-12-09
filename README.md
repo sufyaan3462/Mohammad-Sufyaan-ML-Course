@@ -7,7 +7,7 @@ A portfolio showcasing my coursework in neuroscience and artificial intelligence
 
 ## About Me
 
-I have an Associate degree in Artificial Intelligence and an interest in understanding how artificial intelligence works and how it connects to the human brain. Through this course, I have explored how neuroscience concepts such as memory, learning, and attention can help explain and improve artificial intelligence systems.
+I have an Associate degree in Artificial Intelligence and a strong interest in computers, coding, and technology. I enjoy learning how to write code, solve problems, and build projects using different programming tools.Through this course, I have explored how neuroscience concepts such as memory, learning, and attention can help explain and improve artificial intelligence systems.
 
 This portfolio contains my labs, hands-on exercises, and assignments completed throughout the course. It demonstrates what I have learned about the relationship between neuroscience and AI, along with my progress in applying these concepts through experiments and projects.
 
@@ -19,6 +19,8 @@ This section contains the labs and exercises completed during the course.
 - Lab 4 – L04 Simulating Spiking Neurons
 - Lab 5 – L05 Bio-Inspired Perception Pipeline
 - Lab 7 – L07 A Practice Audit for Your Midterm Project
+- Lab 10 – L10 Neural or Symbolic? Rebuild the Lab Loop
+
 
 ## Course Assignments 
 
