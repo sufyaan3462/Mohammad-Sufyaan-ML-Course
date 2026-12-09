@@ -21,5 +21,3 @@ This assignment helped me understand that the human brain and AI systems have di
 One challenge was explaining the differences between biological intelligence and artificial intelligence while identifying meaningful connections between them.
 
 ## Files
-
-- A01 assignment materials and supporting files.
