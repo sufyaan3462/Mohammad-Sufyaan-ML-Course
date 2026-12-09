@@ -22,4 +22,3 @@ One challenge was understanding how the mathematical model represents the behavi
 
 ## Files
 
-- A04 Wolfram assignment materials and simulation files.
