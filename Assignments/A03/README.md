@@ -21,5 +21,3 @@ I learned that neuroscience provides useful ideas for understanding and developi
 One challenge was connecting biological processes to computational concepts. Understanding how the brain works and comparing it with AI helped me recognize both the similarities and differences.
 
 ## Files
-
-- A03 assignment materials and supporting files.
