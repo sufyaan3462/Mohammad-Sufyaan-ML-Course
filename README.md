@@ -1,5 +1,5 @@
 # Mohammad-Sufyaan-ML-Course
-A portfolio showcasing my coursework in neuroscience and artificial intelligence, including hands-on labs, experiments, assignments, and projects exploring the connections between the human brain and AI. Copy
+A portfolio showcasing my coursework in neuroscience and artificial intelligence, including hands-on labs, experiments, assignments, and projects exploring the connections between the human brain and AI. 
 # Neuroscience as a Model for AI – Course Portfolio
 
 **Student:** Mohammad Sufyaan 
